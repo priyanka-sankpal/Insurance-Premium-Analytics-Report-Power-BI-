@@ -1,4 +1,4 @@
-# Insurance-Premium-Analytics-Report-Power-BI-
+# Insurance-Premium-Analytics-Report 
 A Power BI solution transforming fragmented insurance data into actionable insights. Features RLS, hierarchical drill-throughs, and underwriting risk analysis.
 ##  Project Overview : :desktop_computer:
 This project addresses data fragmentation within the insurance sector by consolidating disparate data streams from agents, regions, and policy types into a unified, actionable intelligence tool. The dashboard provides a "single source of truth" for monitoring premium performance, sales productivity, and underwriting risk.
